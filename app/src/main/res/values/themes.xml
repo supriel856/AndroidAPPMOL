@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.MOLLichnyyKabinet" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/mol_primary</item>
+        <item name="colorSecondary">@color/mol_accent</item>
+        <item name="android:statusBarColor">@color/mol_bg_light</item>
+        <item name="android:navigationBarColor">@color/mol_bg_light</item>
+    </style>
+</resources>
